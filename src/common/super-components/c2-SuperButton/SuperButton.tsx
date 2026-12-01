@@ -8,9 +8,8 @@ type Props = DefaultButtonProps & {
 }
 
 export const SuperButton = memo(({red, className, ...restProps}: Props) => {
-    const finalClassName = `${red ? styles.red : styles.default} ${className}`
 
     return (
-        <button className={finalClassName} {...restProps} />
+        <button className={`${red ? styles.red : styles.default} ${className}`} {...restProps} />
     )
 })

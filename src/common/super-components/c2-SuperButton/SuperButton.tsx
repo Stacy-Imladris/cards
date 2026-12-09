@@ -4,11 +4,9 @@ import styles from './SuperButton.module.css'
 type DefaultButtonProps = DetailedHTMLProps<ButtonHTMLAttributes<HTMLButtonElement>, HTMLButtonElement>
 
 type Props = DefaultButtonProps & {
-    red?: boolean
+  red?: boolean
 }
 
-export const SuperButton = memo(({red, className, ...restProps}: Props) => {
-    return (
-        <button className={`${red ? styles.red : styles.default} ${className}`} {...restProps} />
-    )
-})
+export const SuperButton = memo(({red, className, ...restProps}: Props) =>
+    <button className={`${red ? styles.red : styles.default} ${className}`} {...restProps} />
+)

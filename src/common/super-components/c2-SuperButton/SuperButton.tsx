@@ -1,4 +1,4 @@
-import {ButtonHTMLAttributes, DetailedHTMLProps, memo} from 'react'
+import {type ButtonHTMLAttributes, DetailedHTMLProps, memo} from 'react'
 import styles from './SuperButton.module.css'
 
 type DefaultButtonProps = DetailedHTMLProps<ButtonHTMLAttributes<HTMLButtonElement>, HTMLButtonElement>

@@ -1,7 +1,6 @@
 import {ChangeEvent, DetailedHTMLProps, InputHTMLAttributes, memo} from 'react'
 import s from './SuperCheckbox.module.css'
 
-// тип пропсов обычного инпута
 type DefaultInputProps = DetailedHTMLProps<InputHTMLAttributes<HTMLInputElement>, HTMLInputElement>
 
 type Props = DefaultInputProps & {

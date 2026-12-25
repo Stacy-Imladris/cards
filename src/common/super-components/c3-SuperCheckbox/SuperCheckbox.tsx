@@ -10,7 +10,7 @@ type Props = DefaultInputProps & {
 
 export const SuperCheckbox = memo((
     {
-        type, // достаём и игнорируем чтоб нельзя было задать другой тип инпута
+        type,
         onChange, onChangeChecked,
         className, spanClassName,
         children, // в эту переменную попадёт текст, типизировать не нужно так как он затипизирован в React.FC
